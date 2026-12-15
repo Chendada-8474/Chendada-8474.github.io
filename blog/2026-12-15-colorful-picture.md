@@ -1,6 +1,5 @@
 ---
 title: 飽和度很高的照片
-abstract: true
 ---
 
 
