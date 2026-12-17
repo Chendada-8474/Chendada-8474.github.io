@@ -2,6 +2,9 @@
 title: 對著 AI 讀空氣
 ---
 
+> 這是我在「[BlogBlog 同樂會 - 2026 年 12 月](https://blogblog.club/party/)」的投稿文章。本月主題是「[人際關係與頻率](https://blog.nudoragon.com/post/blogblog-party-relationship)」，由 [龍女](https://blog.nudoragon.com/) 主持。如果你有自己的部落格，歡迎一起來參加！
+
+
 ### 解讀語氣
 
 最近隨著 AI 的普及，特別是 AI Agent，平常工作與日常生活中跟 AI 對話的頻率與時間都大幅上升了。深深地感受到~~自己真的快要失業了~~這個世界的進步。  
